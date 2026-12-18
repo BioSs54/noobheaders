@@ -55,7 +55,7 @@
     "@biomejs/biome": "^2.6.10",
     "@playwright/test": "^1.65.2",
     "@semantic-release/changelog": "^7.0.0",
-    "@semantic-release/exec": "^7.1.0",
+    "@semantic-release/exec": "^8.0.0",
     "@semantic-release/git": "^11.0.1",
     "@types/chrome": "^0.3.10",
     "archiver": "^8.0.0",
